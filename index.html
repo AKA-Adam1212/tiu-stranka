@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="sk">
 <head>
@@ -5,13 +6,13 @@
   <title>League of Legends</title>
 
   <style>
-body {
-  background-color: #0b1d26;
-  color: #e6d5a8;
-  font-family: Arial, sans-serif;
-  font-size: 18px;
-  text-align: center;
-}
+    body {
+      background-color: #0b1d26;
+      color: #e6d5a8;
+      font-family: Arial, sans-serif;
+      font-size: 18px;
+      text-align: center;
+    }
 
     h1 {
       color: #c8aa6e;
@@ -50,11 +51,24 @@ body {
     <a href="https://www.leagueoflegends.com/">oficiálnej stránke League of Legends</a>.
   </p>
 
-<img src="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Darius_64.jpg"
-     alt="Obrázok zo hry League of Legends"
-     width="600"
-     height="300"
-     style="display: block; margin: auto;">
+  <img src="https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Darius_64.jpg"
+       alt="Obrázok zo hry League of Legends"
+       width="600"
+       height="300"
+       style="display: block; margin: auto;">
+
+  <p id="veta">Stlač tlačidlo.</p>
+
+  <button id="tlacidlo">Prepni</button>
+
+  <script>
+    const tlacidlo = document.querySelector('#tlacidlo');
+    const veta = document.querySelector('#veta');
+
+    tlacidlo.addEventListener('click', () => {
+      veta.textContent = 'Toto napísal JavaScript.';
+    });
+  </script>
 
 </body>
 </html>
