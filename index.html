@@ -24,6 +24,11 @@
       padding: 12px;
       margin: 20px auto;
     }
+
+    #pocet {
+      font-size: 35px;
+      font-weight: bold;
+    }
   </style>
 </head>
 
@@ -57,16 +62,34 @@
        height="300"
        style="display: block; margin: auto;">
 
-  <p id="veta">Stlač tlačidlo.</p>
+  <h2>Darius klikačka</h2>
 
-  <button id="tlacidlo">Prepni</button>
+  <p>Koľko killov dokážeš získať?</p>
+
+  <button id="tlacidlo">Získaj kill</button>
+
+  <p>Killy: <span id="pocet">0</span></p>
+
+  <p id="sprava">Začni hrať!</p>
 
   <script>
     const tlacidlo = document.querySelector('#tlacidlo');
-    const veta = document.querySelector('#veta');
+    const vypis = document.querySelector('#pocet');
+    const sprava = document.querySelector('#sprava');
+
+    let pocet = 0;
 
     tlacidlo.addEventListener('click', () => {
-      veta.textContent = 'Toto napísal JavaScript.';
+      pocet = pocet + 1;
+      vypis.textContent = pocet;
+
+      if (pocet >= 10) {
+        sprava.textContent = 'LEGENDARY!';
+      } else if (pocet >= 5) {
+        sprava.textContent = 'DOMINATING!';
+      } else {
+        sprava.textContent = 'FIRST BLOOD!';
+      }
     });
   </script>
 
