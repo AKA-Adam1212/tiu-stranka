@@ -80,6 +80,9 @@
     let pocet = 0;
 
     tlacidlo.addEventListener('click', () => {
+      setTimeout(() => {
+      tlacidlo.disabled = true;
+        }, 10000);
       pocet = pocet + 1;
       vypis.textContent = pocet;
 
