@@ -103,14 +103,14 @@
     const tipPole = document.querySelector('#tip-pole');
     const tipTlacidlo = document.querySelector('#tip-tlacidlo');
     const tipOdpoved = document.querySelector('#tip-odpoved');
-    const cieloveKille = 12;
+    const cieloveKilly = 12;
 
     tipTlacidlo.addEventListener('click', () => {
       const tip = Number(tipPole.value);
 
-      if (tip === cieloveKille) {
+      if (tip === cieloveKilly) {
         tipOdpoved.textContent = 'Trefa!';
-      } else if (tip < cieloveKille) {
+      } else if (tip < cieloveKilly) {
         tipOdpoved.textContent = 'Viac.';
       } else {
         tipOdpoved.textContent = 'Menej.';
