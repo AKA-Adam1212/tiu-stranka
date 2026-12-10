@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="sk">
 <head>
@@ -72,6 +71,12 @@
 
   <p id="sprava">Začni hrať!</p>
 
+  <h2>Hádaj kille</h2>
+  <p>Koľko killov mal Darius v hre?</p>
+  <input id="tip-pole" type="number">
+  <button id="tip-tlacidlo">Skús</button>
+  <p id="tip-odpoved"></p>
+
   <script>
     const tlacidlo = document.querySelector('#tlacidlo');
     const vypis = document.querySelector('#pocet');
@@ -92,6 +97,23 @@
         sprava.textContent = 'DOMINATING!';
       } else {
         sprava.textContent = 'FIRST BLOOD!';
+      }
+    });
+
+    const tipPole = document.querySelector('#tip-pole');
+    const tipTlacidlo = document.querySelector('#tip-tlacidlo');
+    const tipOdpoved = document.querySelector('#tip-odpoved');
+    const cieloveKille = 12;
+
+    tipTlacidlo.addEventListener('click', () => {
+      const tip = Number(tipPole.value);
+
+      if (tip === cieloveKille) {
+        tipOdpoved.textContent = 'Trefa!';
+      } else if (tip < cieloveKille) {
+        tipOdpoved.textContent = 'Viac.';
+      } else {
+        tipOdpoved.textContent = 'Menej.';
       }
     });
   </script>
